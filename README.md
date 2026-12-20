@@ -70,7 +70,6 @@ If you are updating an older SafeCircle installation:
 5. Enter the username and password of the existing account that should own the project. This one-time setup promotes that account to `ADMIN`.
 6. Log in normally. The administrator can then assign moderator roles.
 
-Do not upload your real `.db` files to a public GitHub repository. They can contain email addresses, account information, password hashes, and private chat content.
 
 ## Roles and permissions
 
