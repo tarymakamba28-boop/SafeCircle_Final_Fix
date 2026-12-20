@@ -1,0 +1,27 @@
+target/
+*.class
+*.log
+database/*.db
+database/*.db-shm
+database/*.db-wal
+.idea/
+.vscode/
+# Java build files
+target/
+*.class
+*.log
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment secrets
+.env
+.env.*
