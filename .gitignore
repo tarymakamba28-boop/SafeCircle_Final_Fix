@@ -24,4 +24,4 @@ target/
 
 # Environment secrets
 .env
-.env.*
+.env.*SS
